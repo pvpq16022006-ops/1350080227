@@ -1,0 +1,27 @@
+Class NhanVien
+{
+public string ten;
+public date ngaysinh;
+public string gioitinh;
+public double luong;
+public Nhap/xem ten;
+public Nhap/xem ngaysinh;
+public Nhap/xem gioitinh;
+}
+Class SinhVien
+{
+public string ten;
+public date ngaysinh;
+public string gioitinh;
+public string lop;
+public Nhap/xem ten;
+public Nhap/xem ngaysinh;
+public Nhap/xem gioitinh;
+public Nhap/xem lop;
+Class QuanLyXe
+{
+public string soxe;
+public string chuxe;
+public giaxe;
+public dungtich;
+}
